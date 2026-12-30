@@ -18,17 +18,18 @@
     },
     {
       "year": 2027,
-      "version": 1,
+      "version": 2,
       "path": "2027.json",
       "cityIds": [
-        "safadzhay"
+        "safadzhay",
+        "moscow"
       ],
       "dateFrom": "2027-01-01",
       "dateTo": "2027-12-31",
       "completeYear": true,
       "daysPerCity": 365,
-      "sha256": "dd4975a8bc88c6dfccf7b20addbaf510472af8637b2bc4b9463095536d484298",
-      "bytes": 69764
+      "sha256": "f82c4b8bd349f00c93ca592f3e298318620bec5fc28e504b20f4864b019961e2",
+      "bytes": 139509
     }
   ],
   "holidays": [
