@@ -39,5 +39,21 @@
       "sha256": "bce468f8f6b276ca7e59e836aa712a1120dbaa5b8e480b1470af2b8c57b33d5d",
       "bytes": 2294
     }
+  ],
+  "hijri": [
+    {
+      "year": 2026,
+      "version": 1,
+      "path": "hijri/2026.json",
+      "bytes": 1556,
+      "sha256": "f66d1395f0a28686769d4bbeaca7b7ca991c0ba6fc3e5f33ad201fdbacbd21df"
+    },
+    {
+      "year": 2027,
+      "version": 1,
+      "path": "hijri/2027.json",
+      "bytes": 1784,
+      "sha256": "10fe836a7eba86290acb696049237e7682a96e56a867bc5288de28d2567feabc"
+    }
   ]
 }

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "version": 1,
+  "source": "ДУМ Нижегородской области, Сергач, расписание 2027, страницы 3–14: https://islamnn.ru/namazy/2027/sergach2027.pdf. Последняя запись за пределами 2027 года — техническая граница (условные 30 дней), не подтверждённая дата 2028 года.",
+  "monthStarts": [
+    {
+      "date": "2026-12-10",
+      "hijriYear": 1448,
+      "hijriMonth": 7
+    },
+    {
+      "date": "2027-01-09",
+      "hijriYear": 1448,
+      "hijriMonth": 8
+    },
+    {
+      "date": "2027-02-08",
+      "hijriYear": 1448,
+      "hijriMonth": 9
+    },
+    {
+      "date": "2027-03-09",
+      "hijriYear": 1448,
+      "hijriMonth": 10
+    },
+    {
+      "date": "2027-04-08",
+      "hijriYear": 1448,
+      "hijriMonth": 11
+    },
+    {
+      "date": "2027-05-07",
+      "hijriYear": 1448,
+      "hijriMonth": 12
+    },
+    {
+      "date": "2027-06-06",
+      "hijriYear": 1449,
+      "hijriMonth": 1
+    },
+    {
+      "date": "2027-07-05",
+      "hijriYear": 1449,
+      "hijriMonth": 2
+    },
+    {
+      "date": "2027-08-03",
+      "hijriYear": 1449,
+      "hijriMonth": 3
+    },
+    {
+      "date": "2027-09-02",
+      "hijriYear": 1449,
+      "hijriMonth": 4
+    },
+    {
+      "date": "2027-10-01",
+      "hijriYear": 1449,
+      "hijriMonth": 5
+    },
+    {
+      "date": "2027-10-31",
+      "hijriYear": 1449,
+      "hijriMonth": 6
+    },
+    {
+      "date": "2027-11-29",
+      "hijriYear": 1449,
+      "hijriMonth": 7
+    },
+    {
+      "date": "2027-12-29",
+      "hijriYear": 1449,
+      "hijriMonth": 8
+    },
+    {
+      "date": "2028-01-28",
+      "hijriYear": 1449,
+      "hijriMonth": 9
+    }
+  ]
+}
