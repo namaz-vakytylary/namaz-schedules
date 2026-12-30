@@ -15,6 +15,20 @@
       "daysPerCity": 153,
       "sha256": "b221ece554b325de231ee69f9076f80000cbbfe4ae7a0b90c8f011151e2e7e95",
       "bytes": 58822
+    },
+    {
+      "year": 2027,
+      "version": 1,
+      "path": "2027.json",
+      "cityIds": [
+        "safadzhay"
+      ],
+      "dateFrom": "2027-01-01",
+      "dateTo": "2027-12-31",
+      "completeYear": true,
+      "daysPerCity": 365,
+      "sha256": "dd4975a8bc88c6dfccf7b20addbaf510472af8637b2bc4b9463095536d484298",
+      "bytes": 69764
     }
   ],
   "holidays": [
@@ -23,7 +37,7 @@
       "version": 3,
       "path": "holidays/2026.json",
       "sha256": "bce468f8f6b276ca7e59e836aa712a1120dbaa5b8e480b1470af2b8c57b33d5d",
-"bytes": 2294
+      "bytes": 2294
     }
   ]
 }
